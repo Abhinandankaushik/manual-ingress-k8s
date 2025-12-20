@@ -1,0 +1,3 @@
+## nginx-ingress-controller: 
+```bash
+https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v1.12.1/deploy/static/provider/cloud/deploy.yaml 
